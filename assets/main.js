@@ -154,7 +154,7 @@
     $('#launch-demo').hidden = true;
     iframe = document.createElement('iframe');
     iframe.title = 'Démo de Biopole Esthétique';
-    iframe.src = APP_URL;
+    iframe.src = APP_URL + '?demo'; // démo publique : catalogue fictif, sans code d'accès
     iframe.setAttribute('allow', 'clipboard-write; web-share');
     iframe.addEventListener('load', function () {
       setTimeout(function () { $('#demo-loading').hidden = true; poster.hidden = true; }, 600);
